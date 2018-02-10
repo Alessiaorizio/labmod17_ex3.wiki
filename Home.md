@@ -1,4 +1,4 @@
-MODELLAZIONE DI UNA STANZA DA BAGNO
+MODELLAZIONE DI UN LAVANDINO E UNA VASCA
 
 1,2- Inserimento delle viste dwg fornite dal repository per partire con la modellazione del lavabo.
 Creare un _box_ e modificarlo secondo la forma richiesta dai file di "ricalco".
